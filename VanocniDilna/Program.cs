@@ -6,10 +6,9 @@ class Program
     {
         Console.OutputEncoding = System.Text.Encoding.UTF8;
         Console.WriteLine("Veselé Vánoce!");
-
-
-
-        List<string> _seznamDarku = new List<string>();
+        
+        //List<string> _seznamDarku = new List<string>();
+        List<Darek> _seznamDarku = new List<Darek>();
         
         while (true)
         {
@@ -19,9 +18,17 @@ class Program
             {
                 break;
             }
-            _seznamDarku.Add(input);
+            Console.WriteLine("Zadejte cenu darku: ");
+            int cena = int.Parse(Console.ReadLine());
+            _seznamDarku.Add(new Darek(input, cena));
         }
 
+        
+        
+        
+        
+        
+        /*
         int index = 0;
         foreach (var darek in _seznamDarku)
         {
@@ -29,6 +36,7 @@ class Program
             Console.WriteLine($"{index}) {darek}");
         }
         Console.WriteLine($"Celkem {index} darku");
+        */
         Console.ReadLine();
     }
 }
