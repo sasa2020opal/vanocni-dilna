@@ -24,13 +24,15 @@ class Program
         }
 
         int pocet = 0;
-        //double celkovaCena = 0;
+        double celkovaCena = 0;
         foreach (var darek in _seznamDarku)
         {
             pocet++;
             Console.WriteLine($"{pocet}) {darek.Nazev} : {darek.Cena}Kc");
+            celkovaCena += darek.Cena;
         }
-        
+
+        Console.WriteLine($"Pocet: {pocet}, Celokva cena: {celkovaCena}");
         
         
         
