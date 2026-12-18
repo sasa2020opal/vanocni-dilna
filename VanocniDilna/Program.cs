@@ -23,7 +23,13 @@ class Program
             _seznamDarku.Add(new Darek(input, cena));
         }
 
-        
+        int pocet = 0;
+        //double celkovaCena = 0;
+        foreach (var darek in _seznamDarku)
+        {
+            pocet++;
+            Console.WriteLine($"{pocet}) {darek.Nazev} : {darek.Cena}Kc");
+        }
         
         
         
